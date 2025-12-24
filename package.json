@@ -13,7 +13,7 @@
     "@fluent/bundle": "^0.19.1",
     "@fluent/langneg": "^0.7.0",
     "@fluent/react": "^0.15.2",
-    "@hookform/resolvers": "^3.10.0",
+    "@hookform/resolvers": "^5.2.2",
     "@medusajs/js-sdk": "^2.11.0",
     "@medusajs/types": "^2.11.0",
     "@react-native-async-storage/async-storage": "^2.2.0",
